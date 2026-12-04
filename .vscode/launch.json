@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Verification (All Test Cases)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_verification.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run TestCase2 (Show Windows)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_verification.py",
+      "args": [
+        "--case-dir",
+        "data/TestCase2",
+        "--show"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run TestCase1 TestImage (Show Windows)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_verification.py",
+      "args": [
+        "--cad",
+        "data/TestCase1/FG_00.png",
+        "--real",
+        "data/TestCase1/BG_00_TestImage.png",
+        "--mask",
+        "data/TestCase1/Mask_00_00.bmp",
+        "--json",
+        "data/TestCase1/0000.json",
+        "--output-dir",
+        "outputs/TestCase1/BG_00_TestImage",
+        "--show"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
