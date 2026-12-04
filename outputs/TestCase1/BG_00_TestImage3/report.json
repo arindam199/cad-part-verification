@@ -1,0 +1,545 @@
+{
+  "case_label": "TestCase1/BG_00_TestImage3",
+  "inputs": {
+    "cad": "data\\TestCase1\\FG_00.png",
+    "real": "data\\TestCase1\\BG_00_TestImage3.png",
+    "mask": "data\\TestCase1\\Mask_00_00.bmp",
+    "json": "data\\TestCase1\\0000.json"
+  },
+  "alignment": {
+    "method": "ECC_HOMOGRAPHY",
+    "identity_cc": 0.5062,
+    "ecc_cc": 0.6486,
+    "h_cad_to_real": [
+      [
+        1.032214,
+        -0.014009,
+        -59.064125
+      ],
+      [
+        -0.004271,
+        0.996086,
+        2.305029
+      ],
+      [
+        3e-06,
+        -9e-06,
+        1.0
+      ]
+    ]
+  },
+  "summary": {
+    "all_visible_parts_present": false,
+    "visible_parts_total": 14,
+    "present_count": 12,
+    "absent_count": 2,
+    "occluded_in_cad_count": 3,
+    "aa_artifact_stencil_count": 15,
+    "present_part_names": [
+      "box",
+      "large_washer_5",
+      "large_washer_4",
+      "large_washer_3",
+      "large_washer_2",
+      "large_washer_1",
+      "M8_nuts_3",
+      "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "hex nut style 1 gradeab_iso-7_BRep_1.028"
+    ],
+    "absent_part_names": [
+      "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "hex nut style 1 gradeab_iso-7_BRep_1.003"
+    ],
+    "runtime_seconds": 12.405
+  },
+  "outputs": {
+    "present_parts_image": "outputs\\TestCase1\\BG_00_TestImage3\\present_parts.png",
+    "absent_parts_image": "outputs\\TestCase1\\BG_00_TestImage3\\absent_parts.png",
+    "inspection_summary_image": "outputs\\TestCase1\\BG_00_TestImage3\\inspection_summary.png",
+    "report_json": "outputs\\TestCase1\\BG_00_TestImage3\\report.json"
+  },
+  "parts": [
+    {
+      "stencil_value": 2,
+      "name": "box",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9791,
+      "regime": "LARGE_STRUCTURAL",
+      "bbox_cad": [
+        1254,
+        193,
+        3074,
+        2120
+      ],
+      "area_cad": 2672169,
+      "local_shift_px": [
+        0,
+        0
+      ],
+      "metrics": {
+        "boundary_recall": 0.765,
+        "outer_boundary_recall": 0.8863,
+        "boundary_cos": 0.5012,
+        "core_grad_mean": 4.119,
+        "core_std": 13.858,
+        "entropy_bits": 3.909,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 6,
+      "name": "large_washer_5",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9926,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        1517,
+        1897,
+        1750,
+        2055
+      ],
+      "area_cad": 13905,
+      "local_shift_px": [
+        10,
+        10
+      ],
+      "metrics": {
+        "boundary_recall": 0.81,
+        "outer_boundary_recall": 0.81,
+        "boundary_cos": 0.5862,
+        "core_grad_mean": 12.213,
+        "core_std": 11.207,
+        "entropy_bits": 4.665,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 7,
+      "name": "large_washer_4",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        1405,
+        919,
+        1688,
+        1175
+      ],
+      "area_cad": 25289,
+      "local_shift_px": [
+        0,
+        8
+      ],
+      "metrics": {
+        "boundary_recall": 0.8475,
+        "outer_boundary_recall": 0.8475,
+        "boundary_cos": 0.5394,
+        "core_grad_mean": 16.839,
+        "core_std": 19.917,
+        "entropy_bits": 4.792,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 8,
+      "name": "large_washer_3",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9845,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2553,
+        1851,
+        2781,
+        2024
+      ],
+      "area_cad": 12537,
+      "local_shift_px": [
+        -6,
+        12
+      ],
+      "metrics": {
+        "boundary_recall": 0.755,
+        "outer_boundary_recall": 0.755,
+        "boundary_cos": 0.4807,
+        "core_grad_mean": 17.304,
+        "core_std": 25.939,
+        "entropy_bits": 5.521,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 9,
+      "name": "large_washer_2",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2040,
+        1433,
+        2290,
+        1641
+      ],
+      "area_cad": 17071,
+      "local_shift_px": [
+        -10,
+        12
+      ],
+      "metrics": {
+        "boundary_recall": 0.9,
+        "outer_boundary_recall": 0.9,
+        "boundary_cos": 0.538,
+        "core_grad_mean": 20.198,
+        "core_std": 23.813,
+        "entropy_bits": 5.52,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 10,
+      "name": "large_washer_1",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2658,
+        879,
+        2934,
+        1133
+      ],
+      "area_cad": 23418,
+      "local_shift_px": [
+        -8,
+        12
+      ],
+      "metrics": {
+        "boundary_recall": 0.8875,
+        "outer_boundary_recall": 0.8875,
+        "boundary_cos": 0.5952,
+        "core_grad_mean": 13.45,
+        "core_std": 22.879,
+        "entropy_bits": 5.506,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 16,
+      "name": "M8_nuts_3",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2576,
+        634,
+        2647,
+        744
+      ],
+      "area_cad": 6480,
+      "local_shift_px": [
+        -8,
+        0
+      ],
+      "metrics": {
+        "boundary_recall": 0.9225,
+        "outer_boundary_recall": 0.9225,
+        "boundary_cos": 0.5366,
+        "core_grad_mean": 17.962,
+        "core_std": 35.9,
+        "entropy_bits": 4.242,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9957,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2589,
+        1883,
+        2761,
+        2041
+      ],
+      "area_cad": 20258,
+      "local_shift_px": [
+        6,
+        2
+      ],
+      "metrics": {
+        "boundary_recall": 0.835,
+        "outer_boundary_recall": 0.835,
+        "boundary_cos": 0.4946,
+        "core_grad_mean": 40.726,
+        "core_std": 31.752,
+        "entropy_bits": 5.856,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.986,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2080,
+        1471,
+        2259,
+        1652
+      ],
+      "area_cad": 24811,
+      "local_shift_px": [
+        -12,
+        12
+      ],
+      "metrics": {
+        "boundary_recall": 0.885,
+        "outer_boundary_recall": 0.885,
+        "boundary_cos": 0.4826,
+        "core_grad_mean": 43.648,
+        "core_std": 32.418,
+        "entropy_bits": 5.829,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2698,
+        931,
+        2915,
+        1123
+      ],
+      "area_cad": 30683,
+      "local_shift_px": [
+        6,
+        6
+      ],
+      "metrics": {
+        "boundary_recall": 0.8375,
+        "outer_boundary_recall": 0.8375,
+        "boundary_cos": 0.5636,
+        "core_grad_mean": 34.191,
+        "core_std": 28.529,
+        "entropy_bits": 5.561,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "node_id": 0,
+      "status": "ABSENT",
+      "confidence": 0.58,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        1450,
+        962,
+        1640,
+        1174
+      ],
+      "area_cad": 31493,
+      "local_shift_px": [
+        2,
+        2
+      ],
+      "metrics": {
+        "boundary_recall": 0.775,
+        "outer_boundary_recall": 0.775,
+        "boundary_cos": 0.348,
+        "core_grad_mean": 15.64,
+        "core_std": 13.623,
+        "entropy_bits": 1.819,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": [
+        "flat_or_quantized(ent=1.82)"
+      ]
+    },
+    {
+      "stencil_value": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        1555,
+        1931,
+        1711,
+        2090
+      ],
+      "area_cad": 20102,
+      "local_shift_px": [
+        0,
+        0
+      ],
+      "metrics": {
+        "boundary_recall": 0.77,
+        "outer_boundary_recall": 0.77,
+        "boundary_cos": 0.5024,
+        "core_grad_mean": 32.256,
+        "core_std": 24.148,
+        "entropy_bits": 5.564,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    },
+    {
+      "stencil_value": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "node_id": 0,
+      "status": "ABSENT",
+      "confidence": 0.7454,
+      "regime": "EXTERIOR_PROTRUDING",
+      "bbox_cad": [
+        1244,
+        889,
+        1279,
+        1019
+      ],
+      "area_cad": 3107,
+      "local_shift_px": [
+        -6,
+        1
+      ],
+      "metrics": {
+        "boundary_recall": 0.985,
+        "outer_boundary_recall": 0.9737,
+        "boundary_cos": 0.4773,
+        "core_grad_mean": 27.962,
+        "core_std": 21.235,
+        "entropy_bits": 5.726,
+        "ext_bg_lab_dist": 11.0
+      },
+      "reasons": [
+        "matches_background(Lab_dist=11.0)"
+      ]
+    },
+    {
+      "stencil_value": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "node_id": 0,
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "confidence": 0.0,
+      "regime": "OCCLUDED_IN_CAD",
+      "bbox_cad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "area_cad": 0,
+      "local_shift_px": [
+        0,
+        0
+      ],
+      "metrics": {},
+      "reasons": [
+        "occluded_or_zero_pixels_in_cad_mask"
+      ]
+    },
+    {
+      "stencil_value": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "node_id": 0,
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "confidence": 0.0,
+      "regime": "OCCLUDED_IN_CAD",
+      "bbox_cad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "area_cad": 0,
+      "local_shift_px": [
+        0,
+        0
+      ],
+      "metrics": {},
+      "reasons": [
+        "occluded_or_zero_pixels_in_cad_mask"
+      ]
+    },
+    {
+      "stencil_value": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "node_id": 0,
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "confidence": 0.0,
+      "regime": "OCCLUDED_IN_CAD",
+      "bbox_cad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "area_cad": 0,
+      "local_shift_px": [
+        0,
+        0
+      ],
+      "metrics": {},
+      "reasons": [
+        "occluded_or_zero_pixels_in_cad_mask"
+      ]
+    },
+    {
+      "stencil_value": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "node_id": 0,
+      "status": "PRESENT",
+      "confidence": 0.9524,
+      "regime": "INTERIOR_MOUNTED",
+      "bbox_cad": [
+        2494,
+        660,
+        2590,
+        723
+      ],
+      "area_cad": 5565,
+      "local_shift_px": [
+        3,
+        -11
+      ],
+      "metrics": {
+        "boundary_recall": 0.9925,
+        "outer_boundary_recall": 0.9925,
+        "boundary_cos": 0.4405,
+        "core_grad_mean": 58.906,
+        "core_std": 40.12,
+        "entropy_bits": 6.874,
+        "ext_bg_lab_dist": 999.0
+      },
+      "reasons": []
+    }
+  ]
+}
